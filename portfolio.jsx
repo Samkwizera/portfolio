@@ -95,7 +95,7 @@ function TopNav({ active, onJump }) {
               {it.label}
             </button>
           ))}
-          <a href="mailto:samuelkwizera@gmail.com" style={{
+          <a href="https://mail.google.com/mail/?view=cm&to=sam@courtava.com" target="_blank" rel="noreferrer" style={{
             marginLeft: 12, padding: "9px 16px", borderRadius: 999,
             background: "var(--ink)", color: "var(--bg)",
             fontSize: 13, fontWeight: 500, textDecoration: "none",
@@ -193,6 +193,16 @@ function Hero() {
               }}>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               github.com/Samkwizera
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&to=sam@courtava.com" target="_blank" rel="noreferrer"
+              style={{
+                padding: "13px 22px", borderRadius: 999,
+                background: "var(--accent)", color: "var(--bg)",
+                fontFamily: "var(--ui)", fontSize: 14, fontWeight: 500,
+                textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 10
+              }}>
+              Get in touch
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 11L11 2M11 2H4M11 2V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>
             </a>
           </div>
 
@@ -424,6 +434,19 @@ function Courtava() {
               a real-time sports community platform — discover courts near you,
               see live availability, book in seconds, and grow your local scene.
             </p>
+            <a href="https://courtava.com" target="_blank" rel="noreferrer" style={{
+              display: "inline-flex", alignItems: "center", gap: 8, marginTop: 28,
+              padding: "11px 22px", borderRadius: 999,
+              background: "var(--accent)", color: "var(--bg)",
+              fontFamily: "var(--ui)", fontSize: 13.5, fontWeight: 600,
+              textDecoration: "none", transition: "opacity 0.18s ease"
+            }}
+              onMouseEnter={e => e.currentTarget.style.opacity = "0.85"}
+              onMouseLeave={e => e.currentTarget.style.opacity = "1"}
+            >
+              Visit courtava.com
+              <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2 9L9 2M9 2H3.5M9 2V7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>
+            </a>
           </div>
         </div>
 
@@ -720,42 +743,48 @@ function Projects() {
       cat: "AI · TypeScript",
       desc: "AI-powered virtual networking platform with conversational AI integration.",
       role: "Builder · End-to-end",
-      year: "2025"
+      year: "2025",
+      github: "https://github.com/Samkwizera/amisag-ai"
     },
     {
       name: "Kigali City Directory",
       cat: "Flutter · Maps",
       desc: "Mobile app connecting residents with hospitals, police, parks and public services across Kigali.",
       role: "Builder · End-to-end",
-      year: "2025"
+      year: "2025",
+      github: "https://github.com/Samkwizera/individual_assignment_2"
     },
     {
       name: "GarageGuru",
       cat: "Flutter · Marketplace",
       desc: "Two-sided marketplace connecting car owners with garage service providers — dual user roles.",
       role: "Builder · End-to-end",
-      year: "2025"
+      year: "2025",
+      github: "https://github.com/Bonaeineza31/Garage-Guru"
     },
     {
       name: "Mwitange",
       cat: "USSD · SMS · Healthcare",
       desc: "Connects blood donors with hospitals in real time — designed for low-resource environments.",
       role: "Builder · End-to-end",
-      year: "2024"
+      year: "2024",
+      github: "https://github.com/Samkwizera"
     },
     {
-      name: "Book Recommender",
-      cat: "ML · Python",
-      desc: "Supervised classification & PCA on real-world datasets — collaborative filtering recommendations.",
+      name: "Insurance Predictor",
+      cat: "ML · Python · FastAPI",
+      desc: "Linear regression model predicting US medical insurance charges from demographic & lifestyle factors — live API on Render.",
       role: "ML Engineer",
-      year: "2025"
+      year: "2025",
+      github: "https://github.com/Samkwizera/linear_regression_model"
     },
     {
       name: "AirBnB Clone v1 & v2",
       cat: "Python · Flask · MySQL",
       desc: "Full MVC architecture with REST API — recreating production patterns end-to-end.",
       role: "Builder · End-to-end",
-      year: "2024"
+      year: "2024",
+      github: "https://github.com/Samkwizera/alu-AirBnB_clone"
     }
   ];
 
@@ -796,9 +825,15 @@ function Projects() {
                 fontFamily: "var(--ui)", fontSize: 12
               }}>
                 <span style={{ color: "var(--ink-soft)" }}>{p.role}</span>
-                <span className="proj-arrow" style={{ display: "inline-flex", alignItems: "center", gap: 6, color: "var(--ink)", fontWeight: 500, transition: "gap 0.2s ease" }}>
-                  Read more <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2 9L9 2M9 2H3.5M9 2V7.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg>
-                </span>
+                {p.github ? (
+                  <a href={p.github} target="_blank" rel="noreferrer" className="proj-arrow" style={{ display: "inline-flex", alignItems: "center", gap: 6, color: "var(--ink)", fontWeight: 500, transition: "gap 0.2s ease", textDecoration: "none" }}>
+                    GitHub <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2 9L9 2M9 2H3.5M9 2V7.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg>
+                  </a>
+                ) : (
+                  <span className="proj-arrow" style={{ display: "inline-flex", alignItems: "center", gap: 6, color: "var(--ink)", fontWeight: 500, transition: "gap 0.2s ease" }}>
+                    Read more <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2 9L9 2M9 2H3.5M9 2V7.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg>
+                  </span>
+                )}
               </div>
             </article>
           ))}
@@ -911,7 +946,7 @@ function Education() {
 function Contact() {
   const [copied, setCopied] = useState(false);
   const copy = () => {
-    navigator.clipboard.writeText("samuelkwizera@gmail.com");
+    navigator.clipboard.writeText("sam@courtava.com");
     setCopied(true);
     setTimeout(() => setCopied(false), 1500);
   };
@@ -939,12 +974,26 @@ function Contact() {
           <em style={{ fontStyle: "italic", color: "var(--accent)" }}>building?</em> Let's talk.
         </h2>
 
+        <a href="https://mail.google.com/mail/?view=cm&to=sam@courtava.com" target="_blank" rel="noreferrer" style={{
+          display: "inline-flex", alignItems: "center", gap: 10, marginTop: 40,
+          padding: "15px 28px", borderRadius: 999,
+          background: "var(--accent)", color: "var(--bg)",
+          fontFamily: "var(--ui)", fontSize: 15, fontWeight: 600,
+          textDecoration: "none", transition: "opacity 0.18s ease"
+        }}
+          onMouseEnter={e => e.currentTarget.style.opacity = "0.85"}
+          onMouseLeave={e => e.currentTarget.style.opacity = "1"}
+        >
+          Get in touch
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 11L11 2M11 2H4M11 2V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>
+        </a>
+
         <div style={{
           marginTop: 64, display: "grid",
           gridTemplateColumns: "repeat(3, 1fr)", gap: 24
         }}>
           {[
-            { k: "Email", v: "samuelkwizera@gmail.com", action: copy, actionLabel: copied ? "Copied!" : "Copy" },
+            { k: "Email", v: "sam@courtava.com", action: copy, actionLabel: copied ? "Copied!" : "Copy" },
             { k: "GitHub", v: "github.com/Samkwizera", action: () => window.open("https://github.com/Samkwizera", "_blank"), actionLabel: "Visit" },
             { k: "Location", v: "Kigali, Rwanda", action: null, actionLabel: null }
           ].map((c, i) => (
